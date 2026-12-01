@@ -1,5 +1,7 @@
 # Hackintosh | Notebook Alienware M16 R1, Intel Core i9-13900HX, NVIDIA GeForce RTX 4070 Laptop GPU (8 GB), Intel WiFi/BT + AirDrop | macOS Tahoe 26.7.3
 
+<img width="2009" height="1333" alt="Resume Benchmarks" src="https://github.com/user-attachments/assets/5a95b6b5-0206-4475-a617-6b6ae45f80ad" />
+
 # Basic Information
 
 **macOS**: macOS Tahoe (26.7.3)
